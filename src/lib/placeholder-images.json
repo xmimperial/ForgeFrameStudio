@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landscape-1",
+      "description": "Beautiful mountain landscape",
+      "imageUrl": "https://picsum.photos/seed/12/1280/720",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "city-1",
+      "description": "Night city skyline",
+      "imageUrl": "https://picsum.photos/seed/45/1280/720",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "ocean-1",
+      "description": "Aerial view of ocean waves",
+      "imageUrl": "https://picsum.photos/seed/89/1280/720",
+      "imageHint": "ocean waves"
+    },
+    {
+      "id": "tech-1",
+      "description": "Abstract technology background",
+      "imageUrl": "https://picsum.photos/seed/102/1280/720",
+      "imageHint": "technology abstract"
+    }
+  ]
 }
